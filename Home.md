@@ -1,3 +1,3 @@
 Welcome to the test2 wiki!
 
-[Title]
+[Title](test)
